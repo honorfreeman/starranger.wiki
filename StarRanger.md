@@ -1,4 +1,2 @@
-# StarRanger
-
 ## Description
  -- This is . . .
